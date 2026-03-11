@@ -1,3 +1,19 @@
-# credit-card-fruad-detection-ml
-This project implements a machine learning model to detect fraudulent credit card transactions.  The model is trained using a publicly available dataset from Kaggle and built using Python and Scikit-learn.  It predicts whether a transaction is fraudulent or legitimate based on transaction features.
-This project uses machine learning to detect fraudulent credit card transactions.
+# Credit Card Fraud Detection ML
+
+## Description
+This project implements a machine learning model to detect fraudulent credit card transactions using a dataset from Kaggle.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+
+## Dataset
+Credit Card Fraud Detection Dataset from Kaggle.
+
+## Model
+Classification model used to predict whether a transaction is fraudulent or legitimate.
+
+## Output
+The model predicts if a transaction is fraud or not based on transaction features.
